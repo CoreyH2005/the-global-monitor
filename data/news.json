@@ -1,61 +1,91 @@
 {
-  "updatedAt": "2026-12-02T14:45:33.135Z",
+  "updatedAt": "2026-12-03T19:12:29.025Z",
   "geopolitics": [
     {
-      "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-      "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-02T14:40:14.000Z"
-    },
-    {
-      "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-02T14:39:48.000Z"
-    },
-    {
-      "title": "Albania uses Israeli drones to curb protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-02T14:11:00.000Z"
-    },
-    {
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-02T13:50:57.000Z"
+      "publishedAt": "2026-12-03T18:48:17.000Z"
     },
     {
-      "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
-      "link": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+      "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-02T13:13:54.000Z"
+      "publishedAt": "2026-12-03T18:33:18.000Z"
     },
     {
-      "title": "Floods in Gaza leave families facing harsh tent conditions",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-02T13:00:23.000Z"
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-03T18:01:31.000Z"
     },
     {
-      "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
-      "link": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss",
+      "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+      "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-02T12:47:28.000Z"
+      "publishedAt": "2026-12-03T17:25:16.000Z"
     },
     {
-      "title": "Why Britain’s stepping up war readiness, and what that means",
-      "link": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-03T17:17:29.000Z"
+    },
+    {
+      "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-02T12:26:29.000Z"
+      "publishedAt": "2026-12-03T17:02:45.000Z"
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-03T16:49:43.000Z"
+    },
+    {
+      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-03T16:18:50.000Z"
     }
   ],
   "markets": [
     {
-      "title": "‘The casino has gotten very attractive to people’: Warren Buffett has died at a pivotal moment for the stock market",
-      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-03T18:15:25.000Z"
+    },
+    {
+      "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
+      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-02T13:40:00.000Z"
+      "publishedAt": "2026-12-03T17:55:00.000Z"
+    },
+    {
+      "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+      "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-03T17:52:00.000Z"
+    },
+    {
+      "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-03T17:48:00.000Z"
+    },
+    {
+      "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+      "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-03T17:36:00.000Z"
+    },
+    {
+      "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+      "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-03T16:54:00.000Z"
     },
     {
       "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
@@ -64,40 +94,10 @@
       "publishedAt": "2026-12-02T13:21:54.000Z"
     },
     {
-      "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
-      "link": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-02T12:30:00.000Z"
-    },
-    {
       "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
       "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-01T11:23:18.000Z"
-    },
-    {
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-01T08:27:32.000Z"
-    },
-    {
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-11-30T11:06:32.000Z"
-    },
-    {
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-11-30T06:43:14.000Z"
-    },
-    {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-11-27T13:21:56.000Z"
     }
   ]
 }
