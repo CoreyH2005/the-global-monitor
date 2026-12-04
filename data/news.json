@@ -1,103 +1,103 @@
 {
-  "updatedAt": "2026-12-03T19:12:29.025Z",
+  "updatedAt": "2026-12-04T12:28:04.659Z",
   "geopolitics": [
     {
-      "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T18:48:17.000Z"
-    },
-    {
-      "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-03T18:33:18.000Z"
-    },
-    {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-03T18:01:31.000Z"
+      "publishedAt": "2026-12-04T12:26:31.000Z"
     },
     {
-      "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
-      "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss",
+      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-04T11:52:59.000Z"
+    },
+    {
+      "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-04T11:45:30.000Z"
+    },
+    {
+      "title": "Indian minister uses derogatory slur against Muslims in parliament",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-amit-shah-derogatory-slur-muslims-parliament-india?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-03T17:25:16.000Z"
+      "publishedAt": "2026-12-04T11:38:36.000Z"
     },
     {
-      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T17:17:29.000Z"
-    },
-    {
-      "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
+      "title": "South Korean court lowers ex-President Yoon’s sentence for drone incursions",
+      "link": "https://www.aljazeera.com/news/2026/12/4/south-korean-court-lowers-ex-president-yoons-sentence-for-drone-incursions?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-03T17:02:45.000Z"
+      "publishedAt": "2026-12-04T11:28:35.000Z"
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-03T16:49:43.000Z"
-    },
-    {
-      "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
+      "title": "Inside The Gambia’s election: Why votes are cast with marbles and bells",
+      "link": "https://www.aljazeera.com/news/2026/12/4/inside-the-gambias-election-why-votes-are-cast-with-marbles-and-bells?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-03T16:18:50.000Z"
+      "publishedAt": "2026-12-04T11:07:12.000Z"
+    },
+    {
+      "title": "Iraq’s prime minister has authority, but he is still searching for control",
+      "link": "https://www.aljazeera.com/opinions/2026/12/4/iraqs-prime-minister-has-authority-but-he-is-still-searching-for-control?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-04T10:25:22.000Z"
+    },
+    {
+      "title": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-04T10:24:28.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-03T18:15:25.000Z"
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-04T12:14:00.000Z"
+    },
+    {
+      "title": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-04T12:11:00.000Z"
     },
     {
       "title": "Don’t know how to respond to recent stock market swings? Here’s what most investors do.",
       "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-03T17:55:00.000Z"
+      "publishedAt": "2026-12-04T12:10:00.000Z"
     },
     {
-      "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-      "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
+      "title": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+      "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-03T17:52:00.000Z"
+      "publishedAt": "2026-12-04T12:10:00.000Z"
     },
     {
-      "title": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
-      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
+      "title": "Cybersecurity stocks rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-03T17:48:00.000Z"
+      "publishedAt": "2026-12-04T11:26:00.000Z"
     },
     {
-      "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-      "link": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-03T17:36:00.000Z"
-    },
-    {
-      "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
-      "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-03T16:54:00.000Z"
-    },
-    {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-02T13:21:54.000Z"
-    },
-    {
-      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
       "source": "CNBC Markets",
-      "publishedAt": "2026-12-01T11:23:18.000Z"
+      "publishedAt": "2026-12-04T06:03:37.000Z"
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-03T22:50:01.000Z"
+    },
+    {
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-03T20:04:53.000Z"
     }
   ]
 }
