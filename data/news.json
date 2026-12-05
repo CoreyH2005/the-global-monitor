@@ -1,73 +1,67 @@
 {
-  "updatedAt": "2026-12-05T00:29:25.891Z",
+  "updatedAt": "2026-12-05T15:01:19.238Z",
   "geopolitics": [
     {
-      "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-05T00:00:00.000Z"
-    },
-    {
-      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-04T23:47:16.000Z"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T22:26:29.000Z"
-    },
-    {
-      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-04T22:03:36.000Z"
+      "publishedAt": "2026-12-05T14:53:39.000Z"
     },
     {
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-04T21:55:57.000Z"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-04T21:35:44.000Z"
+      "publishedAt": "2026-12-05T14:15:48.000Z"
     },
     {
-      "title": "Daughter of Uzbekistan’s president elected governing party leader",
-      "link": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-04T21:33:05.000Z"
+      "publishedAt": "2026-12-05T14:15:20.000Z"
     },
     {
-      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-05T13:54:33.000Z"
+    },
+    {
+      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-04T21:30:18.000Z"
+      "publishedAt": "2026-12-05T13:24:16.000Z"
+    },
+    {
+      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
+      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-05T12:50:14.000Z"
+    },
+    {
+      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-05T12:44:30.000Z"
+    },
+    {
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-05T12:31:31.000Z"
     }
   ],
   "markets": [
     {
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-04T23:55:00.000Z"
+      "publishedAt": "2026-12-05T13:31:00.000Z"
     },
     {
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "title": "Why has the stock market’s most famous predictor failed?",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-04T23:38:00.000Z"
-    },
-    {
-      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-04T23:08:00.000Z"
+      "publishedAt": "2026-12-05T13:14:00.000Z"
     },
     {
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -98,6 +92,12 @@
       "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-03T20:04:53.000Z"
+    },
+    {
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-02T13:21:54.000Z"
     }
   ]
 }
