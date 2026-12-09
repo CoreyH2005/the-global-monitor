@@ -1,56 +1,68 @@
 {
-  "updatedAt": "2026-12-08T22:55:55.435Z",
+  "updatedAt": "2026-12-09T09:01:27.174Z",
   "geopolitics": [
     {
-      "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T22:23:32.000Z"
-    },
-    {
-      "title": "French government faces no-confidence vote over budget provision",
-      "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T21:03:36.000Z"
-    },
-    {
-      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-      "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T20:33:18.000Z"
-    },
-    {
-      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T20:32:03.000Z"
-    },
-    {
-      "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+      "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-08T20:29:54.000Z"
+      "publishedAt": "2026-12-09T08:47:51.000Z"
     },
     {
-      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T20:29:18.000Z"
-    },
-    {
-      "title": "Jewish student disrupts AfD vote in German state parliament",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-08T20:20:39.000Z"
-    },
-    {
-      "title": "White House communications director Steven Cheung to step down",
-      "link": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-08T19:52:18.000Z"
+      "publishedAt": "2026-12-09T08:47:35.000Z"
+    },
+    {
+      "title": "Netanyahu’s toxic legacy will haunt Israel for years to come",
+      "link": "https://www.aljazeera.com/news/2026/12/9/netanyahus-toxic-legacy-will-haunt-israel-for-years-to-come?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-09T08:26:31.000Z"
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T08:23:34.000Z"
+    },
+    {
+      "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-09T08:09:37.000Z"
+    },
+    {
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-09T07:55:55.000Z"
+    },
+    {
+      "title": "North Korea fires possible ballistic missile into the sea",
+      "link": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-09T07:43:46.000Z"
+    },
+    {
+      "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+      "link": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-09T07:37:51.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-09T03:15:59.000Z"
+    },
+    {
+      "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+      "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-08T23:15:00.000Z"
+    },
     {
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
       "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
@@ -68,18 +80,6 @@
       "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-08T22:16:00.000Z"
-    },
-    {
-      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-      "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-08T22:06:00.000Z"
-    },
-    {
-      "title": "Has inflation peaked? This bond giant says yes.",
-      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-08T21:56:00.000Z"
     },
     {
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
