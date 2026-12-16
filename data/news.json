@@ -1,85 +1,91 @@
 {
-  "updatedAt": "2026-12-16T16:36:02.277Z",
+  "updatedAt": "2026-12-16T23:42:08.034Z",
   "geopolitics": [
     {
-      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T16:20:50.000Z"
-    },
-    {
-      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-16T16:20:01.000Z"
+      "publishedAt": "2026-12-16T23:12:09.000Z"
     },
     {
-      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
+      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T16:15:23.000Z"
+      "publishedAt": "2026-12-16T22:32:00.000Z"
     },
     {
-      "title": "International coalition appeals to church leaders to act on Palestine",
-      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T16:14:11.000Z"
+      "title": "Latvian security guard jailed for spying for Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T22:15:30.000Z"
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-16T16:13:29.000Z"
+      "publishedAt": "2026-12-16T21:50:42.000Z"
     },
     {
-      "title": "Israeli forces raid school, detain students in occupied West Bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T16:07:43.000Z"
+      "publishedAt": "2026-12-16T21:04:10.000Z"
     },
     {
-      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-16T16:06:36.000Z"
+      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-16T20:59:38.000Z"
     },
     {
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+      "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-16T20:50:26.000Z"
+    },
+    {
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-16T16:02:12.000Z"
+      "publishedAt": "2026-12-16T20:46:34.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-16T22:48:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
       "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-16T15:55:00.000Z"
+      "publishedAt": "2026-12-16T22:46:00.000Z"
     },
     {
-      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T15:41:00.000Z"
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-16T22:44:02.000Z"
     },
     {
-      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
-      "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-16T14:59:00.000Z"
+      "publishedAt": "2026-12-16T21:54:00.000Z"
     },
     {
-      "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-16T14:43:00.000Z"
+      "publishedAt": "2026-12-16T21:41:00.000Z"
     },
     {
-      "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-      "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-16T14:32:00.000Z"
+      "publishedAt": "2026-12-16T21:13:00.000Z"
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -92,12 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-15T19:25:23.000Z"
-    },
-    {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-15T15:45:12.000Z"
     }
   ]
 }
