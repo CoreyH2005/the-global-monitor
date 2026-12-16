@@ -1,67 +1,85 @@
 {
-  "updatedAt": "2026-12-16T05:28:51.516Z",
+  "updatedAt": "2026-12-16T16:36:02.277Z",
   "geopolitics": [
     {
-      "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "title": "Live: Israeli shelling of UN position in Syria kills, wounds peacekeepers",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/live-israeli-shelling-of-un-position-in-syria-kills-wounds-peacekeepers?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T05:09:41.000Z"
+      "publishedAt": "2026-12-16T16:20:50.000Z"
     },
     {
-      "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-      "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-16T05:00:22.000Z"
+      "publishedAt": "2026-12-16T16:20:01.000Z"
     },
     {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T04:49:00.000Z"
-    },
-    {
-      "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-      "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+      "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T04:21:37.000Z"
+      "publishedAt": "2026-12-16T16:15:23.000Z"
     },
     {
-      "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-      "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+      "title": "International coalition appeals to church leaders to act on Palestine",
+      "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-16T16:14:11.000Z"
+    },
+    {
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-16T16:13:29.000Z"
+    },
+    {
+      "title": "Israeli forces raid school, detain students in occupied West Bank",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-16T16:07:43.000Z"
+    },
+    {
+      "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-16T02:54:29.000Z"
+      "publishedAt": "2026-12-16T16:06:36.000Z"
     },
     {
-      "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T02:09:22.000Z"
-    },
-    {
-      "title": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-      "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T02:07:14.000Z"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-16T01:44:27.000Z"
+      "publishedAt": "2026-12-16T16:02:12.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-16T01:35:00.000Z"
+      "publishedAt": "2026-12-16T15:55:00.000Z"
     },
     {
-      "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
-      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-15T21:24:00.000Z"
+      "publishedAt": "2026-12-16T15:41:00.000Z"
+    },
+    {
+      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+      "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-16T14:59:00.000Z"
+    },
+    {
+      "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-16T14:43:00.000Z"
+    },
+    {
+      "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+      "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-16T14:32:00.000Z"
     },
     {
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -80,24 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-15T15:45:12.000Z"
-    },
-    {
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-14T14:31:33.000Z"
-    },
-    {
-      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-14T13:08:20.000Z"
-    },
-    {
-      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-14T11:07:32.000Z"
     }
   ]
 }
