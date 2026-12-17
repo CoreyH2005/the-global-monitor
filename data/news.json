@@ -1,56 +1,68 @@
 {
-  "updatedAt": "2026-12-17T04:15:48.253Z",
+  "updatedAt": "2026-12-17T12:13:40.141Z",
   "geopolitics": [
     {
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T03:35:09.000Z"
-    },
-    {
-      "title": "Security Council fails to break deadlock over next UN secretary-general",
-      "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T01:48:50.000Z"
-    },
-    {
-      "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
-      "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T01:24:52.000Z"
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-17T01:22:57.000Z"
-    },
-    {
-      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-17T01:14:18.000Z"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-17T01:00:52.000Z"
+      "publishedAt": "2026-12-17T12:13:04.000Z"
     },
     {
-      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
-      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T00:59:09.000Z"
-    },
-    {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-17T00:52:38.000Z"
+      "publishedAt": "2026-12-17T12:05:07.000Z"
+    },
+    {
+      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T11:56:50.000Z"
+    },
+    {
+      "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T11:44:57.000Z"
+    },
+    {
+      "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+      "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T11:42:25.000Z"
+    },
+    {
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T11:20:14.000Z"
+    },
+    {
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T10:59:20.000Z"
+    },
+    {
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T10:58:14.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T12:11:00.000Z"
+    },
+    {
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T09:51:00.000Z"
+    },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
       "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
@@ -70,34 +82,22 @@
       "publishedAt": "2026-12-16T22:48:00.000Z"
     },
     {
-      "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T22:46:00.000Z"
-    },
-    {
       "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
       "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-16T22:44:02.000Z"
     },
     {
-      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T21:54:00.000Z"
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-15T20:34:26.000Z"
     },
     {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T21:41:00.000Z"
-    },
-    {
-      "title": "These hardware stocks look like the safest bets in an ‘AI doomsday’ scenario, analyst says",
-      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T21:13:00.000Z"
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-15T19:25:23.000Z"
     }
   ]
 }
