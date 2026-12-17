@@ -1,67 +1,91 @@
 {
-  "updatedAt": "2026-12-17T12:13:40.141Z",
+  "updatedAt": "2026-12-17T21:42:07.961Z",
   "geopolitics": [
     {
-      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
-      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T12:13:04.000Z"
-    },
-    {
-      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-      "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-17T12:05:07.000Z"
+      "publishedAt": "2026-12-17T21:15:30.000Z"
     },
     {
-      "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-17T20:54:19.000Z"
+    },
+    {
+      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T11:56:50.000Z"
+      "publishedAt": "2026-12-17T20:39:15.000Z"
     },
     {
-      "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T11:44:57.000Z"
+      "publishedAt": "2026-12-17T20:27:04.000Z"
     },
     {
-      "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
-      "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T11:42:25.000Z"
+      "publishedAt": "2026-12-17T20:26:51.000Z"
     },
     {
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T11:20:14.000Z"
+      "title": "India and the EU sign landmark free trade agreement",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T20:26:51.000Z"
     },
     {
-      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
-      "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T10:59:20.000Z"
+      "title": "Iranian FM visits western Africa to build trade and security relations",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T20:20:31.000Z"
     },
     {
-      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-17T10:58:14.000Z"
+      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-17T19:47:04.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
       "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-17T12:11:00.000Z"
+      "publishedAt": "2026-12-17T21:28:00.000Z"
     },
     {
-      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
+      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-17T09:51:00.000Z"
+      "publishedAt": "2026-12-17T20:06:00.000Z"
+    },
+    {
+      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
+      "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T19:42:00.000Z"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-17T19:40:59.000Z"
+    },
+    {
+      "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T19:15:00.000Z"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-17T15:09:51.000Z"
     },
     {
       "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
@@ -74,30 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-17T00:01:01.000Z"
-    },
-    {
-      "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-16T22:48:00.000Z"
-    },
-    {
-      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-16T22:44:02.000Z"
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-15T20:34:26.000Z"
-    },
-    {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-15T19:25:23.000Z"
     }
   ]
 }
