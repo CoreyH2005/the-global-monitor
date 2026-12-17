@@ -1,56 +1,68 @@
 {
-  "updatedAt": "2026-12-16T23:42:08.034Z",
+  "updatedAt": "2026-12-17T04:15:48.253Z",
   "geopolitics": [
     {
-      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T03:35:09.000Z"
+    },
+    {
+      "title": "Security Council fails to break deadlock over next UN secretary-general",
+      "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T01:48:50.000Z"
+    },
+    {
+      "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+      "link": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-17T01:24:52.000Z"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-16T23:12:09.000Z"
+      "publishedAt": "2026-12-17T01:22:57.000Z"
     },
     {
-      "title": "Rubbish fills Beirut streets amid Hezbollah protesters’ blockade",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/rubbish-fills-beirut-streets-amid-hezbollah-protesters-blockade?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T22:32:00.000Z"
-    },
-    {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T22:15:30.000Z"
-    },
-    {
-      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
-      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-16T21:50:42.000Z"
-    },
-    {
-      "title": "Pentagon approves first conscientious objector discharge of the Iran war",
-      "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T21:04:10.000Z"
-    },
-    {
-      "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T20:59:38.000Z"
-    },
-    {
-      "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-      "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-16T20:50:26.000Z"
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-17T01:14:18.000Z"
     },
     {
       "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-16T20:46:34.000Z"
+      "publishedAt": "2026-12-17T01:00:52.000Z"
+    },
+    {
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T00:59:09.000Z"
+    },
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-17T00:52:38.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-17T03:52:12.000Z"
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-17T00:01:01.000Z"
+    },
     {
       "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
       "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
@@ -86,18 +98,6 @@
       "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-16T21:13:00.000Z"
-    },
-    {
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-15T20:34:26.000Z"
-    },
-    {
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-15T19:25:23.000Z"
     }
   ]
 }
