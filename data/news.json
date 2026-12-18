@@ -1,67 +1,85 @@
 {
-  "updatedAt": "2026-12-18T03:36:48.085Z",
+  "updatedAt": "2026-12-18T11:52:12.320Z",
   "geopolitics": [
     {
-      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-18T11:36:18.000Z"
+    },
+    {
+      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T11:31:50.000Z"
+    },
+    {
+      "title": "1-month-old baby dies from extreme cold in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/1-month-old-baby-dies-from-extreme-cold-in-gaza?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T11:14:11.000Z"
+    },
+    {
+      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T10:56:28.000Z"
+    },
+    {
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-18T02:38:57.000Z"
+      "publishedAt": "2026-12-18T10:55:10.000Z"
     },
     {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-18T02:02:10.000Z"
-    },
-    {
-      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
-      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T02:01:52.000Z"
-    },
-    {
-      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
-      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T01:28:51.000Z"
-    },
-    {
-      "title": "Republicans defy Trump and override veto to release Epstein files",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T01:01:40.000Z"
-    },
-    {
-      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
-      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T00:07:56.000Z"
-    },
-    {
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
       "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-17T23:57:19.000Z"
+      "publishedAt": "2026-12-18T10:44:25.000Z"
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T10:35:35.000Z"
+    },
+    {
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T10:34:43.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-18T03:26:30.000Z"
+      "title": "AI profits are ‘on steroids’ and it’s going to be bad news if there’s a decline in spending, says famed short seller",
+      "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T11:40:00.000Z"
+    },
+    {
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T10:16:00.000Z"
     },
     {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
       "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-18T02:46:00.000Z"
+      "publishedAt": "2026-12-18T10:14:00.000Z"
+    },
+    {
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T09:07:00.000Z"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-18T03:58:03.000Z"
     },
     {
       "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
@@ -76,28 +94,10 @@
       "publishedAt": "2026-12-17T23:11:00.000Z"
     },
     {
-      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T21:44:00.000Z"
-    },
-    {
-      "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T21:28:00.000Z"
-    },
-    {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
       "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-17T19:40:59.000Z"
-    },
-    {
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T15:09:51.000Z"
     }
   ]
 }
