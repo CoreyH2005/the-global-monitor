@@ -1,73 +1,91 @@
 {
-  "updatedAt": "2026-12-17T21:42:07.961Z",
+  "updatedAt": "2026-12-18T03:36:48.085Z",
   "geopolitics": [
     {
-      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-17T21:15:30.000Z"
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T02:38:57.000Z"
     },
     {
-      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-17T20:54:19.000Z"
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T02:02:10.000Z"
     },
     {
-      "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-      "link": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+      "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+      "link": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:39:15.000Z"
+      "publishedAt": "2026-12-18T02:01:52.000Z"
     },
     {
-      "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
-      "link": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "link": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:27:04.000Z"
+      "publishedAt": "2026-12-18T01:28:51.000Z"
     },
     {
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "link": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:26:51.000Z"
+      "publishedAt": "2026-12-18T01:01:40.000Z"
     },
     {
-      "title": "India and the EU sign landmark free trade agreement",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:26:51.000Z"
+      "publishedAt": "2026-12-18T00:07:56.000Z"
     },
     {
-      "title": "Iranian FM visits western Africa to build trade and security relations",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-17T20:20:31.000Z"
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
-      "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-17T19:47:04.000Z"
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-17T23:57:19.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-18T03:26:30.000Z"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T02:46:00.000Z"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T01:07:00.000Z"
+    },
+    {
+      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T23:11:00.000Z"
+    },
+    {
+      "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-17T21:44:00.000Z"
+    },
     {
       "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
       "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-17T21:28:00.000Z"
-    },
-    {
-      "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
-      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T20:06:00.000Z"
-    },
-    {
-      "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-      "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T19:42:00.000Z"
     },
     {
       "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
@@ -76,28 +94,10 @@
       "publishedAt": "2026-12-17T19:40:59.000Z"
     },
     {
-      "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-17T19:15:00.000Z"
-    },
-    {
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
       "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-17T15:09:51.000Z"
-    },
-    {
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T03:52:12.000Z"
-    },
-    {
-      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T00:01:01.000Z"
     }
   ]
 }
