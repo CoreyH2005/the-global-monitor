@@ -1,56 +1,86 @@
 {
-  "updatedAt": "2026-12-18T21:29:31.901Z",
+  "updatedAt": "2026-12-19T03:30:39.938Z",
   "geopolitics": [
     {
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-18T20:06:55.000Z"
-    },
-    {
-      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T20:06:49.000Z"
+      "publishedAt": "2026-12-19T00:52:41.000Z"
     },
     {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T23:54:45.000Z"
+    },
+    {
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T22:43:57.000Z"
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-18T19:54:20.000Z"
+      "publishedAt": "2026-12-18T22:43:03.000Z"
+    },
+    {
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-18T22:14:40.000Z"
     },
     {
       "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
       "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-18T19:01:45.000Z"
+      "publishedAt": "2026-12-18T21:47:27.000Z"
     },
     {
-      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
-      "link": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T18:50:52.000Z"
-    },
-    {
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T18:46:43.000Z"
-    },
-    {
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-18T18:38:32.000Z"
-    },
-    {
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "link": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-18T18:23:18.000Z"
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-18T21:45:15.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T23:32:00.000Z"
+    },
+    {
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T23:12:00.000Z"
+    },
+    {
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T22:01:00.000Z"
+    },
+    {
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T21:47:00.000Z"
+    },
+    {
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-18T21:37:00.000Z"
+    },
     {
       "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
       "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
@@ -64,40 +94,10 @@
       "publishedAt": "2026-12-18T19:54:20.000Z"
     },
     {
-      "title": "Here’s the setup for tech stocks to rally through the end of the year",
-      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-18T17:44:00.000Z"
-    },
-    {
       "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-18T17:11:02.000Z"
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-18T03:58:03.000Z"
-    },
-    {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-17T19:40:59.000Z"
-    },
-    {
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T15:09:51.000Z"
-    },
-    {
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T03:52:12.000Z"
     }
   ]
 }
