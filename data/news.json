@@ -1,56 +1,62 @@
 {
-  "updatedAt": "2026-12-19T16:24:00.827Z",
+  "updatedAt": "2026-12-19T20:47:18.929Z",
   "geopolitics": [
+    {
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-19T20:38:17.000Z"
+    },
+    {
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T20:02:06.000Z"
+    },
+    {
+      "title": "Why Nigeria’s battleground state is split ahead of January elections",
+      "link": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T19:33:09.000Z"
+    },
+    {
+      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-19T19:28:57.000Z"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-19T19:12:38.000Z"
+    },
     {
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-19T16:20:25.000Z"
+      "publishedAt": "2026-12-19T17:22:40.000Z"
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-19T15:59:59.000Z"
-    },
-    {
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T15:45:05.000Z"
+      "publishedAt": "2026-12-19T17:20:20.000Z"
     },
     {
-      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T15:11:58.000Z"
-    },
-    {
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-19T14:30:01.000Z"
-    },
-    {
-      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T14:07:34.000Z"
-    },
-    {
-      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T13:41:45.000Z"
-    },
-    {
-      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-19T13:33:31.000Z"
+      "publishedAt": "2026-12-19T17:19:35.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-19T19:31:00.000Z"
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -62,18 +68,6 @@
       "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-19T13:31:00.000Z"
-    },
-    {
-      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-      "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-19T13:20:00.000Z"
     },
     {
       "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -98,6 +92,12 @@
       "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-17T19:40:59.000Z"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-17T15:09:51.000Z"
     }
   ]
 }
