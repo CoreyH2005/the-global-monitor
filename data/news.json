@@ -1,103 +1,103 @@
 {
-  "updatedAt": "2026-12-22T05:48:22.268Z",
+  "updatedAt": "2026-12-22T13:19:22.585Z",
   "geopolitics": [
     {
-      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
-      "link": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
+      "link": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:30:27.000Z"
+      "publishedAt": "2026-12-22T13:00:55.000Z"
     },
     {
-      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-      "link": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+      "link": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T05:00:41.000Z"
+      "publishedAt": "2026-12-22T12:58:29.000Z"
     },
     {
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-22T04:04:18.000Z"
+      "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T12:57:35.000Z"
     },
     {
-      "title": "Palestinian man saves puppy after Israeli demolition",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T03:58:42.000Z"
-    },
-    {
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T03:03:14.000Z"
-    },
-    {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-22T02:53:49.000Z"
-    },
-    {
-      "title": "Eisenkot leaves for first meeting with President Trump",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T02:26:20.000Z"
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T12:47:13.000Z"
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-22T01:35:15.000Z"
+      "publishedAt": "2026-12-22T12:47:12.000Z"
+    },
+    {
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-22T12:42:34.000Z"
+    },
+    {
+      "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+      "link": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T12:12:37.000Z"
+    },
+    {
+      "title": "Bodies of Iranians killed in drone strike arrive in Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-22T12:12:33.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T13:11:00.000Z"
+    },
+    {
+      "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+      "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T13:03:00.000Z"
+    },
+    {
+      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+      "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T13:01:00.000Z"
+    },
+    {
+      "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
+      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T12:37:00.000Z"
+    },
+    {
+      "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T12:31:00.000Z"
+    },
+    {
+      "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T11:57:00.000Z"
+    },
+    {
+      "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+      "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T10:13:00.000Z"
+    },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-22T02:48:32.000Z"
-    },
-    {
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T22:07:00.000Z"
-    },
-    {
-      "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T21:32:00.000Z"
-    },
-    {
-      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-21T21:30:00.000Z"
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-18T19:54:20.000Z"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-18T17:11:02.000Z"
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-18T03:58:03.000Z"
-    },
-    {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-17T19:40:59.000Z"
     }
   ]
 }
