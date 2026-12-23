@@ -1,91 +1,91 @@
 {
-  "updatedAt": "2026-12-23T12:58:03.949Z",
+  "updatedAt": "2026-12-23T22:28:59.299Z",
   "geopolitics": [
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T12:40:43.000Z"
-    },
-    {
-      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-      "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T11:45:11.000Z"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T10:59:03.000Z"
-    },
-    {
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-23T10:54:54.000Z"
-    },
-    {
-      "title": "Israeli attacks kill at least five people in Gaza",
-      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T10:39:05.000Z"
-    },
-    {
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T10:07:28.000Z"
-    },
-    {
-      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T10:06:54.000Z"
-    },
-    {
-      "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-      "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-23T09:44:20.000Z"
+      "publishedAt": "2026-12-23T22:19:53.000Z"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-23T22:12:49.000Z"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-23T21:55:01.000Z"
+    },
+    {
+      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T21:54:24.000Z"
+    },
+    {
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T21:43:13.000Z"
+    },
+    {
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T21:33:27.000Z"
+    },
+    {
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T20:45:07.000Z"
+    },
+    {
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T20:42:49.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
-      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T12:36:00.000Z"
+      "publishedAt": "2026-12-23T22:13:00.000Z"
     },
     {
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T12:31:00.000Z"
+      "publishedAt": "2026-12-23T22:03:00.000Z"
     },
     {
-      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
-      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T12:20:00.000Z"
+      "publishedAt": "2026-12-23T21:44:00.000Z"
     },
     {
-      "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T12:05:00.000Z"
+      "publishedAt": "2026-12-23T21:30:00.000Z"
     },
     {
-      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
-      "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T11:19:00.000Z"
+      "publishedAt": "2026-12-23T21:22:00.000Z"
     },
     {
-      "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-23T11:16:00.000Z"
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-23T15:16:06.000Z"
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
