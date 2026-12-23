@@ -1,73 +1,91 @@
 {
-  "updatedAt": "2026-12-23T04:25:35.964Z",
+  "updatedAt": "2026-12-23T12:58:03.949Z",
   "geopolitics": [
     {
-      "title": "Trump says 'no immediate plan' for new military action against Iran",
-      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-23T03:11:07.000Z"
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T12:40:43.000Z"
     },
     {
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+      "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
+      "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T01:49:45.000Z"
+      "publishedAt": "2026-12-23T11:45:11.000Z"
     },
     {
-      "title": "Anti-Eisenkot government protests in Israel",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T01:48:47.000Z"
-    },
-    {
-      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T01:20:45.000Z"
-    },
-    {
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T01:08:42.000Z"
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T10:59:03.000Z"
     },
     {
       "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-23T01:08:35.000Z"
+      "publishedAt": "2026-12-23T10:54:54.000Z"
     },
     {
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "Israeli attacks kill at least five people in Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T00:18:25.000Z"
+      "publishedAt": "2026-12-23T10:39:05.000Z"
     },
     {
-      "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "link": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T00:00:00.000Z"
+      "publishedAt": "2026-12-23T10:07:28.000Z"
+    },
+    {
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "link": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T10:06:54.000Z"
+    },
+    {
+      "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+      "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "source": "CNBC World",
+      "publishedAt": "2026-12-23T09:44:20.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "title": "Humana’s stock is surging thanks to Medicare Advantage. Here’s what could test it next year.",
+      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-22T22:45:00.000Z"
+      "publishedAt": "2026-12-23T12:36:00.000Z"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-22T21:00:00.000Z"
+      "publishedAt": "2026-12-23T12:31:00.000Z"
     },
     {
-      "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-      "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-22T21:00:00.000Z"
+      "publishedAt": "2026-12-23T12:20:00.000Z"
+    },
+    {
+      "title": "The S&P 500 winning streak was snapped. Here’s why 309 stocks tell a different story.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-23T12:05:00.000Z"
+    },
+    {
+      "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+      "link": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-23T11:19:00.000Z"
+    },
+    {
+      "title": "Excluding Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-23T11:16:00.000Z"
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -80,24 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-18T19:54:20.000Z"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-18T17:11:02.000Z"
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-18T03:58:03.000Z"
-    },
-    {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-17T19:40:59.000Z"
     }
   ]
 }
