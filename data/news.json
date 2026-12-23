@@ -1,56 +1,62 @@
 {
-  "updatedAt": "2026-12-22T22:41:10.261Z",
+  "updatedAt": "2026-12-23T04:25:35.964Z",
   "geopolitics": [
     {
-      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-22T22:38:03.000Z"
+      "publishedAt": "2026-12-23T03:11:07.000Z"
     },
     {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T22:17:03.000Z"
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-22T21:32:03.000Z"
-    },
-    {
-      "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T21:31:52.000Z"
+      "publishedAt": "2026-12-23T01:49:45.000Z"
     },
     {
-      "title": "Are Hezbollah protests an existential fight?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss",
+      "title": "Anti-Eisenkot government protests in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T21:26:19.000Z"
+      "publishedAt": "2026-12-23T01:48:47.000Z"
     },
     {
-      "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-22T21:22:48.000Z"
-    },
-    {
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "link": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+      "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-22T21:09:30.000Z"
+      "publishedAt": "2026-12-23T01:20:45.000Z"
     },
     {
-      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T01:08:42.000Z"
+    },
+    {
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
       "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-22T21:08:21.000Z"
+      "publishedAt": "2026-12-23T01:08:35.000Z"
+    },
+    {
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T00:18:25.000Z"
+    },
+    {
+      "title": "Iran war live: Trump says US has ‘no immediate plan’ on Iran",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T00:00:00.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-22T22:45:00.000Z"
+    },
     {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -62,12 +68,6 @@
       "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
       "source": "MarketWatch",
       "publishedAt": "2026-12-22T21:00:00.000Z"
-    },
-    {
-      "title": "Moderna is leading the S&P 500 this year. Here’s what next for its personalized cancer vaccine.",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-22T20:19:00.000Z"
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
