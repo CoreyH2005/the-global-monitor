@@ -1,53 +1,53 @@
 {
-  "updatedAt": "2026-12-23T22:28:59.299Z",
+  "updatedAt": "2026-12-24T04:32:24.875Z",
   "geopolitics": [
     {
-      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-23T22:19:53.000Z"
-    },
-    {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-23T22:12:49.000Z"
-    },
-    {
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "source": "CNBC World",
-      "publishedAt": "2026-12-23T21:55:01.000Z"
-    },
-    {
-      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "title": "Trump signs $1.4 trillion farm bill into law",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T21:54:24.000Z"
+      "publishedAt": "2026-12-24T03:43:41.000Z"
     },
     {
-      "title": "International force to deploy to Gaza by February: Board of Peace official",
-      "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T21:43:13.000Z"
+      "publishedAt": "2026-12-24T02:10:17.000Z"
     },
     {
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T21:33:27.000Z"
+      "publishedAt": "2026-12-24T01:12:41.000Z"
     },
     {
-      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T20:45:07.000Z"
+      "publishedAt": "2026-12-24T00:30:20.000Z"
     },
     {
-      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T20:42:49.000Z"
+      "publishedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-23T23:54:02.000Z"
+    },
+    {
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T23:37:15.000Z"
+    },
+    {
+      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-23T23:23:27.000Z"
     }
   ],
   "markets": [
