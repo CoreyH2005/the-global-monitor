@@ -1,85 +1,67 @@
 {
-  "updatedAt": "2026-12-24T04:32:24.875Z",
+  "updatedAt": "2026-12-24T13:04:08.616Z",
   "geopolitics": [
     {
-      "title": "Trump signs $1.4 trillion farm bill into law",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T03:43:41.000Z"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T02:10:17.000Z"
-    },
-    {
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "link": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T01:12:41.000Z"
-    },
-    {
-      "title": "US and China extend trade truce by 6 months, Trump administration says",
-      "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T00:30:20.000Z"
-    },
-    {
-      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-23T23:54:02.000Z"
+      "publishedAt": "2026-12-24T12:52:12.000Z"
     },
     {
-      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T23:37:15.000Z"
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T12:22:55.000Z"
     },
     {
-      "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-24T12:14:10.000Z"
+    },
+    {
+      "title": "Burkina Faso, Mali, Niger warn against plots to ‘destabilise’ AES alliance",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/burkina-faso-mali-niger-warn-against-plots-to-destabilise-aes-alliance?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-23T23:23:27.000Z"
+      "publishedAt": "2026-12-24T12:00:14.000Z"
+    },
+    {
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T11:43:44.000Z"
+    },
+    {
+      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T10:46:42.000Z"
+    },
+    {
+      "title": "International Stabilisation Force to deploy in Gaza by February",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T10:44:22.000Z"
+    },
+    {
+      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-24T10:34:32.000Z"
     }
   ],
   "markets": [
     {
-      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "title": "The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak?",
+      "link": "https://www.marketwatch.com/story/the-santa-claus-rally-starts-today-can-it-snap-a-historic-s-p-500-holiday-losing-streak-38235367?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T22:13:00.000Z"
+      "publishedAt": "2026-12-24T12:06:00.000Z"
     },
     {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-23T22:03:00.000Z"
-    },
-    {
-      "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-23T21:44:00.000Z"
-    },
-    {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-23T21:30:00.000Z"
-    },
-    {
-      "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+      "title": "Does the stock market close early today for Christmas Eve? What’s open on Christmas Day?",
       "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-23T21:22:00.000Z"
+      "publishedAt": "2026-12-24T12:05:00.000Z"
     },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -98,6 +80,24 @@
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-18T19:54:20.000Z"
+    },
+    {
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-18T17:11:02.000Z"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-18T03:58:03.000Z"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-17T19:40:59.000Z"
     }
   ]
 }
