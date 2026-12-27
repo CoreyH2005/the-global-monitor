@@ -1,61 +1,85 @@
 {
-  "updatedAt": "2026-12-27T12:30:06.560Z",
+  "updatedAt": "2026-12-27T21:47:09.598Z",
   "geopolitics": [
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-27T21:08:48.000Z"
+    },
+    {
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T20:50:19.000Z"
+    },
+    {
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "link": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T20:45:19.000Z"
+    },
+    {
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T20:37:26.000Z"
+    },
+    {
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T19:53:49.000Z"
+    },
+    {
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-27T17:54:48.000Z"
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-27T12:29:32.000Z"
+      "publishedAt": "2026-12-27T17:51:10.000Z"
     },
     {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-27T12:01:12.000Z"
-    },
-    {
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T11:24:35.000Z"
-    },
-    {
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T11:16:44.000Z"
-    },
-    {
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T11:11:06.000Z"
-    },
-    {
-      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T11:09:07.000Z"
-    },
-    {
-      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T09:41:08.000Z"
-    },
-    {
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-27T09:15:20.000Z"
+      "publishedAt": "2026-12-27T17:00:00.000Z"
     }
   ],
   "markets": [
     {
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T18:29:00.000Z"
+    },
+    {
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-26T18:45:00.000Z"
+      "publishedAt": "2026-12-27T15:30:00.000Z"
+    },
+    {
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T15:25:00.000Z"
+    },
+    {
+      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+      "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-27T13:15:00.000Z"
     },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
@@ -74,30 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-18T19:54:20.000Z"
-    },
-    {
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-18T17:11:02.000Z"
-    },
-    {
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-18T03:58:03.000Z"
-    },
-    {
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-17T19:40:59.000Z"
-    },
-    {
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "source": "CNBC Markets",
-      "publishedAt": "2026-12-17T15:09:51.000Z"
     }
   ]
 }
