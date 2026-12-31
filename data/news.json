@@ -1,85 +1,79 @@
 {
-  "updatedAt": "2026-12-31T13:46:15.496Z",
+  "updatedAt": "2026-12-31T23:01:45.705Z",
   "geopolitics": [
     {
-      "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T13:19:06.000Z"
-    },
-    {
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-31T13:11:15.000Z"
+      "publishedAt": "2026-12-31T22:42:42.000Z"
     },
     {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "link": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2026-12-31T22:27:48.000Z"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-31T21:46:27.000Z"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
       "source": "CNBC World",
-      "publishedAt": "2026-12-31T13:02:21.000Z"
+      "publishedAt": "2026-12-31T21:18:13.000Z"
     },
     {
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T12:59:41.000Z"
+      "publishedAt": "2026-12-31T21:17:56.000Z"
     },
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2026-12-31T12:33:17.000Z"
+      "publishedAt": "2026-12-31T21:12:28.000Z"
     },
     {
-      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-      "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T12:29:02.000Z"
+      "publishedAt": "2026-12-31T20:56:00.000Z"
     },
     {
-      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2026-12-31T12:12:55.000Z"
-    },
-    {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2026-12-31T11:25:36.000Z"
+      "publishedAt": "2026-12-31T20:34:16.000Z"
     }
   ],
   "markets": [
     {
-      "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
-      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T12:48:00.000Z"
+      "publishedAt": "2026-12-31T20:35:00.000Z"
     },
     {
-      "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-      "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T12:31:00.000Z"
+      "publishedAt": "2026-12-31T19:21:00.000Z"
     },
     {
-      "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-      "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
+      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T12:31:00.000Z"
+      "publishedAt": "2026-12-31T18:43:00.000Z"
     },
     {
-      "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-      "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
+      "title": "How the stock market has been transformed heading into 2027",
+      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T12:30:00.000Z"
-    },
-    {
-      "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-      "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
+      "publishedAt": "2026-12-31T18:16:00.000Z"
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -98,6 +92,12 @@
       "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "source": "CNBC Finance",
       "publishedAt": "2026-12-28T14:33:25.000Z"
+    },
+    {
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-23T15:16:06.000Z"
     }
   ]
 }
