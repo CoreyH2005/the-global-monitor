@@ -1,79 +1,67 @@
 {
-  "updatedAt": "2027-01-01T14:20:50.212Z",
+  "updatedAt": "2027-01-01T23:07:26.015Z",
   "geopolitics": [
     {
-      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T13:54:17.000Z"
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2027-01-01T23:06:33.000Z"
     },
     {
-      "title": "Iran to host meeting with five regional countries: Why it matters",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T13:20:02.000Z"
+      "publishedAt": "2027-01-01T22:32:50.000Z"
     },
     {
-      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T12:54:02.000Z"
-    },
-    {
-      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
-      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T12:52:59.000Z"
-    },
-    {
-      "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-      "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T11:15:34.000Z"
-    },
-    {
-      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2027-01-01T11:03:29.000Z"
+      "publishedAt": "2027-01-01T22:20:53.000Z"
     },
     {
-      "title": "Ukraine reports six civilians killed during new year truce with Russia",
-      "link": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "source": "CNBC World",
+      "publishedAt": "2027-01-01T21:01:48.000Z"
+    },
+    {
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
       "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T10:43:59.000Z"
+      "publishedAt": "2027-01-01T19:59:05.000Z"
     },
     {
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2027-01-01T10:41:37.000Z"
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T19:23:44.000Z"
+    },
+    {
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T19:15:02.000Z"
+    },
+    {
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-01T18:19:04.000Z"
     }
   ],
   "markets": [
     {
-      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T20:35:00.000Z"
+      "publishedAt": "2027-01-01T18:04:00.000Z"
     },
     {
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "publishedAt": "2026-12-31T19:21:00.000Z"
-    },
-    {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T18:43:00.000Z"
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "publishedAt": "2026-12-31T18:16:00.000Z"
+      "publishedAt": "2027-01-01T17:45:00.000Z"
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -98,6 +86,18 @@
       "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-23T15:16:06.000Z"
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "CNBC Markets",
+      "publishedAt": "2026-12-22T02:48:32.000Z"
+    },
+    {
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "source": "CNBC Finance",
+      "publishedAt": "2026-12-18T19:54:20.000Z"
     }
   ]
 }
