@@ -1,56 +1,62 @@
 {
-  "updatedAt": "2027-01-01T23:07:26.015Z",
+  "updatedAt": "2027-01-02T04:29:34.820Z",
   "geopolitics": [
     {
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T04:03:12.000Z"
+    },
+    {
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T03:52:07.000Z"
+    },
+    {
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T02:47:19.000Z"
+    },
+    {
+      "title": "Trump says the U.S. has launched airstrikes against Iran",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "CNBC World",
+      "publishedAt": "2027-01-02T01:47:44.000Z"
+    },
+    {
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T01:30:16.000Z"
+    },
+    {
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T01:29:08.000Z"
+    },
+    {
+      "title": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
+      "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "publishedAt": "2027-01-01T23:06:33.000Z"
-    },
-    {
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T22:32:50.000Z"
-    },
-    {
-      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "publishedAt": "2027-01-01T22:20:53.000Z"
-    },
-    {
-      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "source": "CNBC World",
-      "publishedAt": "2027-01-01T21:01:48.000Z"
-    },
-    {
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T19:59:05.000Z"
-    },
-    {
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T19:23:44.000Z"
-    },
-    {
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "link": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T19:15:02.000Z"
-    },
-    {
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "publishedAt": "2027-01-01T18:19:04.000Z"
+      "publishedAt": "2027-01-01T23:42:46.000Z"
     }
   ],
   "markets": [
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "publishedAt": "2027-01-02T02:26:00.000Z"
+    },
     {
       "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
       "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
@@ -92,12 +98,6 @@
       "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
       "source": "CNBC Markets",
       "publishedAt": "2026-12-22T02:48:32.000Z"
-    },
-    {
-      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "source": "CNBC Finance",
-      "publishedAt": "2026-12-18T19:54:20.000Z"
     }
   ]
 }
